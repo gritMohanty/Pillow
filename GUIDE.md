@@ -1,5 +1,9 @@
 # Pillow 1.3
 
+[Try six illustrated writing exercises](docs/WORKSHOP.md) · [Install Pillow](README.md#install-on-mac) · [Set up local models](README.md#optional-local-models)
+
+[Dictation](#dictation) · [Literary tools](#literary-tools) · [Writing](#writing) · [At the desk](#at-the-desk) · [Live suggestions](#live-suggestions) · [Working with Ozan](#working-with-ozan) · [Saving](#saving)
+
 Open Pillow.app. Start typing in Untitled or use ⌘O to import a copy. Import reads UTF-8 text and Markdown, RTF and PDFs with a text layer. It creates one plain-text scene. Proofread PDF extraction and split at the cursor where needed. Formatting and images are not retained.
 
 ## Dictation

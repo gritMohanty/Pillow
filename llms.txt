@@ -10,6 +10,7 @@ The Mac disk image includes Pillow and the optional Pillow Dictation Lab. The ap
 
 - [Project and requirements](https://github.com/gritMohanty/Pillow)
 - [Mac download and release notes](https://github.com/gritMohanty/Pillow/releases/latest)
+- [Illustrated workshop with practice drafts for fiction, poetry, essays and memoir](https://github.com/gritMohanty/Pillow/blob/main/docs/WORKSHOP.md)
 - [Writing, revision, export and backups](https://github.com/gritMohanty/Pillow/blob/main/GUIDE.md)
 - [Optional dictation settings and speech comparison](https://github.com/gritMohanty/Pillow/blob/main/DictationLab/README.md)
 - [Model provenance and dependencies](https://github.com/gritMohanty/Pillow/blob/main/THIRD_PARTY.md)

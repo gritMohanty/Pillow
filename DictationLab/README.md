@@ -1,6 +1,8 @@
 # Pillow Dictation Lab
 
-A standalone, sandboxed macOS 26+ research app for Apple Silicon. From the repository root, run `./DictationLab/build.sh` and open **DictationLab/dist/Pillow Dictation Lab.app**. Run the remaining commands in this guide from `DictationLab/`. Its bundle identifier is **local.pillowresearch.DictationLab**. The lab manages Pillow’s local dictation settings. It has no manuscript discovery, Gemma client or outgoing network entitlement. The app is signed ad hoc for local use.
+Pillow Dictation Lab is a sandboxed companion app for Apple Silicon Macs running macOS 26 or later. [Download the disk image](https://github.com/gritMohanty/Pillow/releases/latest/download/Pillow.dmg), drag **Pillow Dictation Lab** into Applications and open it once. Try the [dialogue exercise](../docs/WORKSHOP.md#dictate-a-conversation) to set up a character’s name and speak a line into Pillow.
+
+To build from source, run `./DictationLab/build.sh` from the repository root and open **DictationLab/dist/Pillow Dictation Lab.app**. Run the remaining commands in this guide from `DictationLab/`. The lab has no manuscript discovery, Gemma client or outgoing network entitlement.
 
 ![A guided reading with timed pauses](../docs/dictation-lab.png)
 
