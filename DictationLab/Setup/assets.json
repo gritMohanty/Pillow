@@ -1,0 +1,114 @@
+{
+  "ultra": {
+    "repo": "FluidInference/parakeet-ultra-coreml",
+    "rev": "95eaa59a39d4394f047a4dc5cce480388a60d1b6",
+    "files": [
+      {
+        "name": "Decoder.mlmodelc/analytics/coremldata.bin",
+        "size": 243,
+        "digest": "fe92b6cfaa012abd5248c0bc877832f19807015abffc60d87b8ccc8ccb48b3b5"
+      },
+      {
+        "name": "Decoder.mlmodelc/coremldata.bin",
+        "size": 560,
+        "digest": "3b06e66768f0df7e21795f50e2b29300e33eeb1a2579dc42c695279c2d308497"
+      },
+      {
+        "name": "Decoder.mlmodelc/model.mil",
+        "size": 13110,
+        "digest": "36dcd5cbb71d13f42a177427ddbab7539e0d167e"
+      },
+      {
+        "name": "Decoder.mlmodelc/weights/weight.bin",
+        "size": 23604992,
+        "digest": "02a0d219f281b9665bc10c8768649403b2eebbbf4b44c627041d948e0de11bb4"
+      },
+      {
+        "name": "Encoder.mlmodelc/analytics/coremldata.bin",
+        "size": 243,
+        "digest": "d87101d824d6723cf95304da33755c3c60e762663b9ef2b0c4bd0aa166a09a0d"
+      },
+      {
+        "name": "Encoder.mlmodelc/coremldata.bin",
+        "size": 514,
+        "digest": "397a84a4062f563cbc5f56077c674f09a61d85be5090f61d2f1932afb92ac0fe"
+      },
+      {
+        "name": "Encoder.mlmodelc/model.mil",
+        "size": 1002653,
+        "digest": "8c5c9915fc71bb7e9b0be1e7b55e38ec6a007e7f"
+      },
+      {
+        "name": "Encoder.mlmodelc/weights/weight.bin",
+        "size": 594211328,
+        "digest": "315ba01f33cadbf601d43ac7f5c86208b7aa75fdaa34705c9869d5abe3521c9b"
+      },
+      {
+        "name": "JointDecisionv3.mlmodelc/analytics/coremldata.bin",
+        "size": 243,
+        "digest": "68d38ca646aebafa7a9329e2efda50f5767c49e89fdb5f77f212072bb66f97c4"
+      },
+      {
+        "name": "JointDecisionv3.mlmodelc/coremldata.bin",
+        "size": 592,
+        "digest": "5e3af5a4ce686f6c237cadbd9284e10d333bc0e1546633cd0e430e6194044bc4"
+      },
+      {
+        "name": "JointDecisionv3.mlmodelc/model.mil",
+        "size": 11777,
+        "digest": "be552d46f98f9dc9b242b0d1659833db60aa3f83"
+      },
+      {
+        "name": "JointDecisionv3.mlmodelc/weights/weight.bin",
+        "size": 12642764,
+        "digest": "3f310b85b82341c53ec383025ab094a4e462ee1c592e1ad7c6bfe39cff66ca25"
+      },
+      {
+        "name": "Preprocessor.mlmodelc/analytics/coremldata.bin",
+        "size": 243,
+        "digest": "c9beeb989c8d66f8be11df59bc6df277ec76cee404f6865b46243835ef562f6d"
+      },
+      {
+        "name": "Preprocessor.mlmodelc/coremldata.bin",
+        "size": 486,
+        "digest": "dbde3f2300842c1fd51ef3ff948a0bcffe65ffd2dca10707f2509f32c1d65b1d"
+      },
+      {
+        "name": "Preprocessor.mlmodelc/metadata.json",
+        "size": 2841,
+        "digest": "06162c58cf2f5343a0e60f36f843bcdf3cc58527"
+      },
+      {
+        "name": "Preprocessor.mlmodelc/model.mil",
+        "size": 28181,
+        "digest": "f987e2479228436c49189aa47edb376db74dcff5"
+      },
+      {
+        "name": "Preprocessor.mlmodelc/weights/weight.bin",
+        "size": 491072,
+        "digest": "129b76e3aeafa8afa3ea76d995b964b145fe83700d579f6ff42c4c38fa0968ea"
+      },
+      {
+        "name": "README.md",
+        "size": 2235,
+        "digest": "a166d3e4fdaa2a42338309881c41b5ab4ca50b10"
+      },
+      {
+        "name": "parakeet_vocab.json",
+        "size": 151122,
+        "digest": "c684822ec3b671ebc449c433a7012398d39b8bb0"
+      }
+    ]
+  },
+  "turbo": {
+    "repo": "ggerganov/whisper.cpp",
+    "rev": "5359861c739e955e79d9a303bcbc70fb988958b1",
+    "files": [
+      {
+        "name": "ggml-large-v3-turbo.bin",
+        "size": 1624555275,
+        "digest": "1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69"
+      }
+    ]
+  }
+}

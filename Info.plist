@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Pillow</string>
+<key>CFBundleDisplayName</key><string>Pillow</string>
+<key>CFBundleIdentifier</key><string>local.marginalia.typewriter</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleExecutable</key><string>Pillow</string>
+<key>CFBundleShortVersionString</key><string>1.3</string>
+<key>CFBundleVersion</key><string>11</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>NSMicrophoneUsageDescription</key><string>Dictate into your draft using Parakeet on this Mac. Pillow does not save audio.</string>
+<key>CFBundleIconFile</key><string>Pillow.icns</string>
+<key>NSAppleEventsUsageDescription</key><string>Use your Mac’s Spotify playback controls when you choose them in Pillow.</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

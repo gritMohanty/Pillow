@@ -1,0 +1,42 @@
+# Local build outputs and dependencies
+.build/
+.swiftpm/
+.deps/
+build.noindex/
+dist/
+*.app/
+.DS_Store
+__pycache__/
+*.log
+
+# Libraries, preferences and private data
+Library*.json
+PillowVoice.json
+Backups/
+Manuscripts/
+Recordings/
+*.wav
+*.aiff
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.caf
+*.pdf
+*.rtf
+*.docx
+.env*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Local models and runtimes
+Models/
+*.gguf
+*.bin
+*.safetensors
+*.mlmodel*
+*.dylib
+
+.lab/

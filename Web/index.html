@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; img-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Pillow</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header id="bar">
+<button data-c="outline" title="Manuscripts  ⌘1" aria-label="Manuscripts"><svg><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg></button>
+<div class="drag"></div>
+<button id="breadcrumb" data-c="outline"></button>
+<div class="drag"></div>
+<button data-c="history" title="Scene history  ⇧⌘D" aria-label="Scene history"><svg viewBox="0 0 20 20"><path d="M3 8a7 7 0 1 1 1 6M3 4v4h4M10 6v4l3 2"/></svg></button>
+<button data-c="notes" title="Notebook  ⌘2" aria-label="Notebook"><svg viewBox="0 0 20 20"><rect x="4" y="2.5" width="13" height="15" rx="2"/><path d="M7 3v14M10 7h4M10 10h3"/></svg></button>
+<button data-c="ask" title="Ask Ozan  ⌘J" aria-label="Ask Ozan"><svg><path d="M5 3.5h10q3 0 3 3v5q0 3-3 3H9L4 18v-3.6Q2 14 2 11.5v-5q0-3 3-3Z"/><path d="M6 8h8M6 11h5"/></svg></button>
+<button data-c="zen" title="Zen  ⇧⌘F" aria-label="Zen"><svg><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></svg></button>
+</header>
+<main>
+<aside id="left" hidden></aside>
+<div id="page">
+<textarea id="draft" aria-label="Manuscript text" placeholder="Start writing…" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" disabled></textarea>
+</div>
+<aside id="right" hidden></aside>
+</main>
+<section id="speechBar" aria-label="Dictation" hidden>
+<span id="speechState" role="status"></span><span id="speechPreview" dir="auto"></span>
+<button id="speechStop" data-c="dictate">Stop　esc</button>
+<button id="speechInsert" data-c="speechInsert" hidden>Insert here</button>
+<button id="speechDiscard" data-c="speechDiscard" hidden>Discard</button>
+</section>
+<footer>
+<button data-c="music" title="Music  ⇧⌘M" aria-label="Music"><svg><path d="M8 14.5V5l9-2v9.5M8 8l9-2"/><ellipse cx="5.5" cy="15" rx="2.5" ry="1.9"/><ellipse cx="14.5" cy="13" rx="2.5" ry="1.9"/></svg></button>
+<button id="mic" data-c="dictate" title="Start dictation  ⇧⌘I" aria-label="Dictation" aria-pressed="false"><svg viewBox="0 0 20 20"><rect x="7" y="1.8" width="6" height="10" rx="3"/><path d="M4 9a6 6 0 0 0 12 0M10 15v3.2M7 18.2h6"/></svg></button>
+<button data-c="stats" id="counts"></button>
+<button data-c="commands" aria-label="Commands" title="Commands  ⌘K"><span id="save"></span><svg><circle cx="4" cy="10" r=".8"/><circle cx="10" cy="10" r=".8"/><circle cx="16" cy="10" r=".8"/></svg></button>
+</footer>
+<button id="exit" data-c="zen">Exit Zen　esc</button>
+<section id="notebook" aria-label="Private notebook" hidden>
+<header><button data-c="backDraft" title="Return to manuscript  ⌘2">← Manuscript</button><div class="drag"></div><small id="noteSave" role="status"></small><span class="private">Private · Excluded from exports and Ozan</span></header>
+<div id="noteDesk">
+<nav id="noteList" aria-label="Notebook pages"></nav>
+<section id="notePage">
+<div class="row between"><h2 id="noteTitle"></h2><div id="noteTools" class="row"></div></div>
+<div id="noteSurface"></div>
+</section>
+</div>
+</section>
+<dialog id="sheet"></dialog><div id="toast" role="status" hidden></div>
+<script src="app.js"></script></body></html>
