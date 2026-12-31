@@ -22,3 +22,15 @@ The first command tests notebook editing, history, undo and persistence. The sec
 With Ozan installed, use `./test.sh --editor` for chat and review, `./test.sh --literary` for literary tools or `./test.sh --model` for the longer regression suite. For speech integration tests, see [model verification](DictationLab/README.md#model-verification).
 
 Describe the user-visible change, your macOS and Swift versions, and the checks you ran. Flag any change to stored library data, network access, microphone use or model requirements.
+
+## Packaging a Mac download
+
+Use a clean checkout for a release. With Python 3.11 or later, create a virtual environment and install the disk image builder.
+
+```sh
+python3 -m venv .deps/dmg-tools
+.deps/dmg-tools/bin/python -m pip install dmgbuild==2.0.0
+PATH="$PWD/.deps/dmg-tools/bin:$PATH" ./Scripts/package.sh
+```
+
+The script builds and tests both apps, stages selected files, removes debug information, signs locally, tests the staged apps and creates a read-only disk image. Only `dist/Pillow.dmg` and `dist/SHA256SUMS.txt` are release assets. Inspect the mounted disk image and scan the release contents and Git history for secrets before publishing. This process provides no Apple Developer ID signature or notarization.

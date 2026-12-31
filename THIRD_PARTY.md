@@ -19,3 +19,7 @@ Both apps use a subset of FluidAudio with a replacement Swift package manifest i
 - [Parakeet Ultra for Core ML](https://huggingface.co/FluidInference/parakeet-ultra-coreml/tree/95eaa59a39d4394f047a4dc5cce480388a60d1b6) by FluidInference, converted from [Moondream Parakeet Ultra](https://huggingface.co/moondream/parakeet-ultra), based on [NVIDIA Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3). The setup helper downloads unmodified files. See [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [Whisper large v3 turbo](https://huggingface.co/ggerganov/whisper.cpp/tree/5359861c739e955e79d9a303bcbc70fb988958b1) is a conversion of [OpenAI Whisper](https://github.com/openai/whisper). See the [Whisper license](https://github.com/openai/whisper/blob/main/LICENSE).
 - Apple supplies its speech assets through macOS. Spotify playback requires a separate installation. Neither is distributed here.
+
+## Packaged downloads
+
+The Mac disk image contains the llama.cpp server and its required dynamic libraries. Its runtime folder includes the upstream license and the notices for [nlohmann/json](Scripts/Notices/LICENSE-jsonhpp) and [cpp-httplib](Scripts/Notices/LICENSE-httplib). The [dmgbuild](https://github.com/dmgbuild/dmgbuild) utility is only used to assemble the disk image.

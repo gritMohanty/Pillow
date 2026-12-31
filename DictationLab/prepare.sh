@@ -21,5 +21,7 @@ if ! test -x "$cmake"; then
   echo "ad697643a00d9ba85179590a383c4f7401169b55ebf4b8b2938daf28c6bdeb6d  cmake.whl" | shasum -a 256 -c -
   unzip -qo cmake.whl 'cmake/data/*' -d tools
 fi
-"$cmake" -S whisper -B native -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DWHISPER_BUILD_TESTS=OFF -DWHISPER_BUILD_EXAMPLES=OFF -DWHISPER_BUILD_SERVER=OFF -DGGML_METAL_EMBED_LIBRARY=ON -DGGML_CCACHE=OFF -DCMAKE_OSX_DEPLOYMENT_TARGET=26.0
+"$cmake" -S whisper -B native -DCMAKE_BUILD_TYPE=Release \
+  "-DCMAKE_C_FLAGS=-ffile-prefix-map=$PWD=." "-DCMAKE_CXX_FLAGS=-ffile-prefix-map=$PWD=." \
+  -DBUILD_SHARED_LIBS=OFF -DWHISPER_BUILD_TESTS=OFF -DWHISPER_BUILD_EXAMPLES=OFF -DWHISPER_BUILD_SERVER=OFF -DGGML_METAL_EMBED_LIBRARY=ON -DGGML_CCACHE=OFF -DCMAKE_OSX_DEPLOYMENT_TARGET=26.0
 "$cmake" --build native --parallel 5 --target whisper

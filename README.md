@@ -1,12 +1,23 @@
 # Pillow
 
-Pillow is a local writing app for Apple Silicon Macs. Organize a manuscript into chapters and scenes, keep a separate notebook, and bring back a sentence from an earlier draft without losing the rest of your edits.
+**[Download Pillow for Mac](https://github.com/gritMohanty/Pillow/releases/latest/download/Pillow.dmg)** · [Release notes and checksum](https://github.com/gritMohanty/Pillow/releases/latest) · [Writing guide](GUIDE.md)
 
-Writing, autosave, scene history and plain-text export work without an account or a model. Add local dictation or ask Ozan for a second reading when you want one.
+Pillow is a free, open-source writing app for **Apple Silicon Macs running macOS 26 or later**. Keep a journal, draft an essay, write poetry or organize a novel into chapters and scenes. Save ideas in a separate notebook and restore a sentence from an earlier draft without losing the rest of your edits.
+
+Writing, autosave, scene history and plain-text export work offline without an account or a model. Dictation and editorial feedback use optional local models.
+
+## Install on Mac
+
+1. Open **Pillow.dmg** and drag **Pillow** to **Applications**. For custom dictation settings and speech tests, drag **Pillow Dictation Lab** there too.
+2. Eject the disk image and open **Pillow** from Applications. You can start writing immediately.
+
+**First launch** — This release is ad hoc signed and has no Apple notarization. macOS may block it. Only if you trust the download and have verified its source, follow [Apple’s instructions for opening an app from an unidentified developer](https://support.apple.com/en-us/102445). Never override a malware or damaged-app alert.
+
+Start typing, press ⌘1 to organize scenes, or press ⌘2 for the notebook. Save a snapshot with ⌘S and compare it with the current draft using ⇧⌘D. See the [writing guide](GUIDE.md) for import, export, keyboard shortcuts and recovery.
 
 ![Scene history comparing two versions of a sample scene, with individual changes available to restore](docs/scene-history.png)
 
-## Build and open Pillow
+## Build from source (optional)
 
 Use macOS 26 or later on Apple Silicon with Git and Swift 6.2 or later, including the macOS 26 SDK or newer. Install the Xcode command line tools with `xcode-select --install` if needed.
 
@@ -19,11 +30,9 @@ open build.noindex/Pillow.app
 
 The first build fetches pinned dependencies and signs the app locally. It does not install model weights. Builds can run offline once the dependencies are cached. The app uses AppKit and WebKit, with no Node toolchain required.
 
-Start typing, press ⌘1 to organize scenes, or press ⌘2 for the notebook. Save a snapshot with ⌘S and compare it with the current draft using ⇧⌘D. See the [writing guide](GUIDE.md) for import, export, keyboard shortcuts and recovery.
-
 ## Optional local models
 
-Read the [dependency and model notes](THIRD_PARTY.md) before downloading. Run these commands from the repository root.
+Read the [dependency and model notes](THIRD_PARTY.md) before downloading. No rebuild is needed. The Ozan setup works from any folder. For dictation, [download the source ZIP](https://github.com/gritMohanty/Pillow/archive/refs/heads/main.zip), unzip it and run the commands from the extracted Pillow folder, or use a Git checkout.
 
 ### Dictate into a scene
 
@@ -55,7 +64,9 @@ Select a paragraph and press ⌘Return for a review, or ⌘J for chat. Ozan runs
 
 ## Pillow Dictation Lab
 
-The companion app lets you set vocabulary and pause timing for Pillow. You can also replay a single recording through Parakeet Ultra, Whisper Turbo and Apple SpeechAnalyzer, then compare corrections before revealing which engine wrote each transcript.
+The optional companion app is included in the disk image. It lets you set vocabulary and pause timing for Pillow. You can also replay a single recording through Parakeet Ultra, Whisper Turbo and Apple SpeechAnalyzer, then compare corrections before revealing which engine wrote each transcript.
+
+If building from source, run the following commands.
 
 ```sh
 ./DictationLab/build.sh

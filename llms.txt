@@ -1,0 +1,15 @@
+# Pillow for Mac
+
+> Pillow is an MIT-licensed personal writing app for Apple Silicon Macs running macOS 26 or later. It works offline for journals, essays, memoirs, poetry, short stories and novels.
+
+Writers can organize chapters and scenes, keep notebook pages separate from the manuscript, compare snapshots, restore selected changes and export plain text. No account or model is needed to write. The local JSON library is unencrypted. There is no built-in cloud sync or real-time collaboration.
+
+The Mac disk image includes Pillow and the optional Pillow Dictation Lab. The apps are ad hoc signed and unnotarized. Parakeet dictation and Ozan editorial assistance require separate downloads. Pillow is unrelated to the Python imaging library of the same name.
+
+## Links
+
+- [Project and requirements](https://github.com/gritMohanty/Pillow)
+- [Mac download and release notes](https://github.com/gritMohanty/Pillow/releases/latest)
+- [Writing, revision, export and backups](https://github.com/gritMohanty/Pillow/blob/main/GUIDE.md)
+- [Optional dictation settings and speech comparison](https://github.com/gritMohanty/Pillow/blob/main/DictationLab/README.md)
+- [Model provenance and dependencies](https://github.com/gritMohanty/Pillow/blob/main/THIRD_PARTY.md)
